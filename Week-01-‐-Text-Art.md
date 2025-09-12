@@ -29,32 +29,7 @@ Experimented and refined
 
 Tried different radius sizes until the circle looked balanced.
 Adjusted spacing to keep borders aligned despite emoji width issues.
+
 Reflection
 This small sketch taught me how powerful even simple loops and conditions can be for creating visuals. At first the code only printed repeated street names, but step by step it became a recognizable park map with personality. I also learned about console quirks in Swift — like why circles look oval and why emojis can misalign borders. Going forward, I want to explore ways of layering more descriptive language (trees, pigeons, paths) and maybe even animate parts of the sketch. It feels rewarding to see a familiar place emerge from nothing but text and logic.
 
-About
-No description, website, or topics provided.
-Resources
-[ Readme](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz#readme-ov-file)
-[ Activity](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/activity)
-Stars
-[ 0 stars](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/stargazers)
-Watchers
-[ 0 watching](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/watchers)
-Forks
-[ 0 forks](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/forks)
-[Releases](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/releases)
-No releases published
-[Create a new release](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/releases/new)
-[Packages](https://github.com/users/Lkxxxxin56/packages?repo_name=molab-2025-09-lizzzz)
-No packages published
-[Publish your first package](https://github.com/Lkxxxxin56/molab-2025-09-lizzzz/packages)
-Languages
-Swift
-100.0%
-Footer
-© 2025 GitHub, Inc.
-Footer navigation
-[Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
-[Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
-[Security](https://github.com/security)
